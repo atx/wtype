@@ -148,7 +148,7 @@ static const struct { const char *name; enum wtype_mod mod; } mod_names[] = {
 	{"mod1", WTYPE_MOD_ALT},
 	{"mod2", WTYPE_MOD_MOD2},
 	{"mod3", WTYPE_MOD_MOD3},
-	{"mod4", WTYPE_MOD_ALTGR},
+	{"mod4", WTYPE_MOD_LOGO},
 };
 
 
